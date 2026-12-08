@@ -1,6 +1,6 @@
 # Bache Córdoba
 
-App colaborativa para reportar baches y problemas en las calles de Córdoba Capital.
+Plataforma ciudadana colaborativa para el reporte y seguimiento de baches en Córdoba, Argentina. Código abierto, sin API Keys.
 
 ## Estado
 En desarrollo - Fase 1 (MVP)
